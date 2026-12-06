@@ -63,7 +63,7 @@ struct ContentView: View {
 
 | Platform | Minimum Version |
 | --- | --- |
-| iOS | 18.0 |
+| iOS | 26.0 |
 
 ComponentKit has no external dependencies.
 
